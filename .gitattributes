@@ -1,0 +1,5 @@
+*.bat  text eol=crlf
+*.bit  binary
+*.elf  binary
+*.xsa  binary
+soc/*.rpt linguist-generated

@@ -1,0 +1,73 @@
+25/12/2026 16:24:26  N = 4, KMAX = 512, firmware 0x00020000, sa_init = 0, timer 100 MHz
+
+A. TU KIEM TRA IP
+  Dau ra INT32 tho, SEQ va OVL         258 phep kiem, 0 loi  PASS
+  Cuc tri -128 x -128, K = 512          17 phep kiem, 0 loi  PASS
+  Doi nhom cot bang B_BASE             195 phep kiem, 0 loi  PASS
+  Hau xu ly 16 bo tham so             2064 phep kiem, 0 loi  PASS
+  Tham so sai -> ERR                   135 phep kiem, 0 loi  PASS
+  Ghi va START khi BUSY                900 phep kiem, 0 loi  PASS
+  SOFT_RST giua lo                     899 phep kiem, 0 loi  PASS
+
+B. THOI GIAN LOP LOC ANH (us)
+ Lan 1: hai ban C lech nhau 0 gia tri
+  Cach chay                       im2col     ghi A   cho IP    doc C       tong  so C cu so C t.uu
+  C ban dau                                                            131456.5    1.00x     0.16x
+  C toi uu                                                              21428.8    6.13x     1.00x
+  IP tung tile, SEQ (cu)         34677.7   20488.5   1528.0   4516.7    61705.4    2.13x     0.35x  CYCLES 39401 sai 0 PASS
+  IP theo lo, SEQ (cu)           34460.0   18551.1    470.1   2866.0    56442.6    2.33x     0.38x  CYCLES 39401 sai 0 PASS
+  IP theo lo, OVL (cu)           34460.0   18551.1    341.9   2866.0    56314.5    2.33x     0.38x  CYCLES 26703 sai 0 PASS
+  IP theo lo, SEQ (toi uu)        3889.9    2916.9    470.1    616.0     7997.2   16.44x     2.68x  CYCLES 39401 sai 0 PASS
+  IP theo lo, OVL (toi uu)        3889.9    2916.9    341.9    616.0     7869.1   16.71x     2.72x  CYCLES 26703 sai 0 PASS
+ Lan 2: hai ban C lech nhau 0 gia tri
+  Cach chay                       im2col     ghi A   cho IP    doc C       tong  so C cu so C t.uu
+  C ban dau                                                            131456.5    1.00x     0.16x
+  C toi uu                                                              21428.8    6.13x     1.00x
+  IP tung tile, SEQ (cu)         34677.7   20488.5   1528.0   4516.7    61705.4    2.13x     0.35x  CYCLES 39401 sai 0 PASS
+  IP theo lo, SEQ (cu)           34460.0   18551.1    470.1   2866.0    56442.6    2.33x     0.38x  CYCLES 39401 sai 0 PASS
+  IP theo lo, OVL (cu)           34460.0   18551.1    341.9   2866.0    56314.5    2.33x     0.38x  CYCLES 26703 sai 0 PASS
+  IP theo lo, SEQ (toi uu)        3889.9    2916.9    470.1    616.0     7997.2   16.44x     2.68x  CYCLES 39401 sai 0 PASS
+  IP theo lo, OVL (toi uu)        3889.9    2916.9    341.9    616.0     7869.1   16.71x     2.72x  CYCLES 26703 sai 0 PASS
+
+C. BO PHEP GEMM (CYCLES do / du doan)
+  K = 9    T = 56  SEQ 1288/1288  OVL 518/518  sai 0/0  PASS
+  K = 27   T = 18  SEQ 738/738  OVL 500/500  sai 0/0  PASS
+  K = 72   T = 7   SEQ 602/602  OVL 518/518  sai 0/0  PASS
+  K = 400  T = 1   SEQ 414/414  OVL 414/414  sai 0/0  PASS
+  K = 3    T = 3   SEQ 51/51  OVL 25/25  sai 0/0  PASS
+
+D. LOAT 30 ANH, IP theo lo OVL, so voi NumPy tren PC
+   1/30 mau              15376/15376 trung, CYCLES 26703  PASS
+   2/30 den              15376/15376 trung, CYCLES 26703  PASS
+   3/30 trang            15376/15376 trung, CYCLES 26703  PASS
+   4/30 soc doc 1px      15376/15376 trung, CYCLES 26703  PASS
+   5/30 soc ngang 1px    15376/15376 trung, CYCLES 26703  PASS
+   6/30 ban co           15376/15376 trung, CYCLES 26703  PASS
+   7/30 chuyen sac       15376/15376 trung, CYCLES 26703  PASS
+   8/30 vong tron        15376/15376 trung, CYCLES 26703  PASS
+   9/30 mot diem         15376/15376 trung, CYCLES 26703  PASS
+  10/30 o vuong do       15376/15376 trung, CYCLES 26703  PASS
+  11/30 o vuong luc      15376/15376 trung, CYCLES 26703  PASS
+  12/30 o vuong lam      15376/15376 trung, CYCLES 26703  PASS
+  13/30 nhieu 1          15376/15376 trung, CYCLES 26703  PASS
+  14/30 nhieu 2          15376/15376 trung, CYCLES 26703  PASS
+  15/30 nhieu 3          15376/15376 trung, CYCLES 26703  PASS
+  16/30 nhieu 4          15376/15376 trung, CYCLES 26703  PASS
+  17/30 nhieu 5          15376/15376 trung, CYCLES 26703  PASS
+  18/30 nhieu 6          15376/15376 trung, CYCLES 26703  PASS
+  19/30 nhieu 7          15376/15376 trung, CYCLES 26703  PASS
+  20/30 nhieu 8          15376/15376 trung, CYCLES 26703  PASS
+  21/30 nhieu 9          15376/15376 trung, CYCLES 26703  PASS
+  22/30 nhieu 10         15376/15376 trung, CYCLES 26703  PASS
+  23/30 nhieu 11         15376/15376 trung, CYCLES 26703  PASS
+  24/30 nhieu 12         15376/15376 trung, CYCLES 26703  PASS
+  25/30 nhieu 0/255 1    15376/15376 trung, CYCLES 26703  PASS
+  26/30 nhieu 0/255 2    15376/15376 trung, CYCLES 26703  PASS
+  27/30 nhieu 0/255 3    15376/15376 trung, CYCLES 26703  PASS
+  28/30 nhieu 0/255 4    15376/15376 trung, CYCLES 26703  PASS
+  29/30 nhieu 0/255 5    15376/15376 trung, CYCLES 26703  PASS
+  30/30 nhieu 0/255 6    15376/15376 trung, CYCLES 26703  PASS
+  Tong: 461280/461280 gia tri trung
+
+==== KET LUAN: PASS ====
+Hinh: ket_qua_them/loat_anh.png

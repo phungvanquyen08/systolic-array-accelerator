@@ -1,0 +1,20 @@
+# Vivado, XSim
+soc/proj_*/
+soc/reports_*/
+soc/*.xsa
+!soc/soc_N4_tm.xsa
+sim/vec/
+sim/logs/
+xsim.dir/
+.Xil/
+*.jou
+*.log
+*.pb
+*.wdb
+
+# Vitis
+sw/vitis/ws/
+
+# Python
+__pycache__/
+sw/pc/ket_qua*
