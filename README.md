@@ -25,6 +25,16 @@ Nét liền là dữ liệu, nét đứt là điều khiển và cấu hình.
 
 <img src="docs/kit.jpg" width="480" alt="Chạy trên kit Arty A7-35T">
 
+## Video demo
+
+Lọc ảnh bất kỳ do người dùng đưa vào:
+
+https://github.com/user-attachments/assets/63374ec6-2adb-4d62-b7d2-9d182d34d102
+
+Lọc ảnh mẫu của chương trình:
+
+https://github.com/user-attachments/assets/a18f4b02-98a7-41d7-b081-f7853005b2f9
+
 ## Cấu trúc
 
 ```
